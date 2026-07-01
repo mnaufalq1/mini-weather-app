@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3222/3222736.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <title>Weather Apps</title>
+</head>
+<body>
+    <div class="tombol-tema-container">
+        <button id="tombol-tema" class="tombol-tema">🌙</button>
+        <button id="tombol-satuan" class="tombol-tema">°F</button>
+    </div>
+    <h1 class="judul">Info Cuaca</h1>
+    <div class="container">
+        <input type="text" class="input" id="nama" placeholder="Masukkan Nama Kota">
+        <button class="tombol" id="tombol">Cari</button>
+    </div>
+    <div id="wadah-favorit" class="wadah-favorit">
+    </div>
+    <div class="card" id="hasil">Isi atau Klik Peta tersebut untuk mendapatkan Info Cuaca</div>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

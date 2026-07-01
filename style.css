@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70rem;
+  background-image: url("https://www.image2url.com/r2/default/images/1782716324502-57db874a-4652-483c-8fde-5d21a4d8c42f.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+body.dark-mode {
+  background-image: url("https://www.image2url.com/r2/default/images/1782783460380-3f010235-84b0-4298-b6f3-94beead9bd9d.jpg"); 
+  /* background-color: #1e272e;  */
+}
+
+body.dark-mode .judul {
+  color: #f5f6fa;
+}
+
+.judul {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+.input:focus{
+  border: 1px solid #090909c4;
+}
+
+.tombol {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #3498db;
+  color: white;
+  margin-left: 10px;
+}
+
+.tombol:hover{
+  background-color: #2980b9;
+}
+.tombol:active{
+  background-color: #013c55;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  transition: background-color 0.5s ease; /* Animasi halus saat warna berubah */
+  background-color: #f0f0f0;
+  width: 300px;
+  text-align: center;
+}
+
+.card.cerah {
+  background-color: #35e0f7;
+  color: #263238;
+}
+
+.card.hujan {
+  background-color: #cfd8dc;
+  color: #263238;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #2980b9;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.card:hover{
+  transform: translateY(-10px);
+  transition: transform 1s ease-in-out;
+}
+
+#map {
+  height: 300px;
+  width: 300px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.info-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.info-header h2 {
+  margin-bottom: 10px;
+  color: #2980b9;
+}
+
+.tombol-tema {
+  padding: 8px 15px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  background-color: #ffffffb8;
+  color: #333333;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.tombol-tema-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+@media (max-width: 768px) {
+  body {
+    height: 100vh;
+  }
+  #map {
+    height: 200px;
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 200px;
+  }
+}
+
+@media (max-width: 320px) {
+  .card {
+    width: 150px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: auto;
+    padding: 20px 0;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .judul {
+    margin-top: 20px;
+  }
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    max-width: 400px; 
+    margin-bottom: 20px;
+  }
+
+  .input {
+    flex: 1;
+    font-size: 0.9rem;
+  }
+
+  .tombol {
+    font-size: 0.9rem;
+    margin-left: 8px;
+  }
+
+  .card {
+    width: 85%;
+    max-width: 320px;
+    font-size: 0.9rem;
+    padding: 16px;
+  }
+
+  .card h2 {
+    font-size: 1.2rem;
+  }
+
+  .card p {
+    font-size: 0.95rem;
+  }
+
+  #map {
+    width: 85%;
+    max-width: 320px;
+    height: 220px;
+    margin-top: 15px;
+  }
+
+  .tombol-tema-container {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+  }
+}
+
+@media (max-width: 320px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .input {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .tombol {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.wadah-favorit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 300px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.tombol-kota-favorit {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 5px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.tombol-kota-favorit:hover {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+.tombol-bintang {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: transform 0.1s ease;
+}
+
+.tombol-bintang:active {
+  transform: scale(1.2);
+}
